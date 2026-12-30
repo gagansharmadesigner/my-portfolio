@@ -21,7 +21,7 @@
           <button class="menu-toggle" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="main-nav">☰</button>
           <nav id="main-nav" class="main-nav" aria-label="Main navigation">
             ${navItems.map(item => `<a href="${item.href}" class="${page === item.key ? 'active' : ''}" ${page === item.key ? 'aria-current="page"' : ''}><span class="nav-number">${item.num}</span>${item.label}</a>`).join('')}
-            <a class="button small" href="contact.html">Start a project <span class="arrow">↗</span></a>
+            <a class="button small contact-btn" href="contact.html">Start a project <span class="arrow">↗</span></a>
           </nav>
         </div>
       </header>`;
