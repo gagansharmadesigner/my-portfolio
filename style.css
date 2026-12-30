@@ -71,16 +71,16 @@ img{max-width:100%}
   background:var(--ink);color:var(--paper);font-size:14px;line-height:20px;font-weight:600;
   transition:background .2s,color .2s,border-color .2s,transform .2s;
 }
-.small {
-    padding: 9px 18px;
-    color: #fff !important;
-}
+
 .button:hover{background:var(--accent);border-color:var(--accent);color:white;transform:translateY(-1px)}
 .button.line{background:transparent;color:var(--ink);border-color:rgba(22,21,15,.28)}
 .button.line:hover{background:var(--ink);border-color:var(--ink);color:var(--paper)}
 .button.light{background:var(--paper);color:var(--ink);border-color:var(--paper)}
 .button.light:hover{background:var(--accent);border-color:var(--accent);color:white}
-.button.small{padding:9px 18px}
+.button.small{
+    padding: 9px 18px;
+    color: #fff !important;
+}
 .arrow{font-family:'Geist Mono',monospace;font-size:13px;line-height:1}
 .mono{font-family:'Geist Mono',monospace}
 .eyebrow,.section-num,.card-meta,.tag,.small-label{
