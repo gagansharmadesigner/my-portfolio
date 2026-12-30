@@ -71,7 +71,7 @@ img{max-width:100%}
   background:var(--ink);color:var(--paper);font-size:14px;line-height:20px;font-weight:600;
   transition:background .2s,color .2s,border-color .2s,transform .2s;
 }
-.button.small {
+.small {
     padding: 9px 18px;
     color: #fff !important;
 }
